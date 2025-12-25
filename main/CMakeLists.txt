@@ -28,4 +28,5 @@ idf_component_register(
                                      "./Buzzer"
                                      "./BAT_Driver"
                                      "."
+                        REQUIRES bt esp_adc esp_lcd esp_timer esp_wifi fatfs nvs_flash
                         )
